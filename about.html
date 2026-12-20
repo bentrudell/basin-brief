@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — The Basin Brief</title>
+<meta name="claude:search" content="About page for a weekly newsletter on Western Canadian oil and gas. Explains who writes it, why, how the data is gathered and where every number comes from.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+.ah{padding-bottom:44px}
+.ah h1{font-size:clamp(34px,5.5vw,52px);margin:24px 0 14px;max-width:760px}
+.ah p{font-size:19px;opacity:.9;max-width:620px}
+main{padding:48px 0 64px}
+main h2{font-size:26px;margin-top:34px}
+.src{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:8px 20px;margin:0;font-size:16px}
+.src dt{font-weight:700}.src dd{margin:0;color:var(--mute)}
+@media(max-width:560px){.src{grid-template-columns:minmax(0,1fr)}.src dd{margin-bottom:8px}}
+</style>
+<header class="band ah"><div class="wrap">
+  <nav class="top">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 48" width="28" height="34" aria-hidden="true"><rect width="40" height="48" rx="9" fill="#e0115f"/><path d="M5 11c6 0 9 4 15 4s9-4 15-4M5 19c6 0 9 4 15 4s9-4 15-4M5 27c6 0 9 4 15 4s9-4 15-4M5 35c6 0 9 4 15 4s9-4 15-4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>The Basin Brief</a>
+    <div class="links"><a href="index.html#archive">Archive</a><a href="about.html">About</a></div>
+  </nav>
+  <h1>A weekly read on the basin, from someone who grew up in it.</h1>
+  <p>Accurate, plain-language coverage of Western Canada's oil and gas industry, for people who work in it and people who just want to understand it.</p>
+</div></header>
+
+<main><div class="wrap narrow">
+  <h2>Who writes it</h2>
+  <p>I'm Ben. I grew up in Calgary, have an HBA from Ivey Business School, and I'm doing a Master of Engineering in Chemical and Biochemical Engineering at Western. I've worked in midstream business development at AltaGas and on the finance and regulatory side at the Alberta Energy Regulator.</p>
+  <p>I started The Basin Brief to keep myself honest about what's actually happening in the basin, and to explain it to friends who don't work in energy but care where Alberta is headed.</p>
+
+  <h2>How it's made</h2>
+  <p>Every issue is built from public data. The well licence counts come straight from the AER's daily licence lists, tallied by a script in this site's repo. Prices, rigs and deals come from market data and company releases, and every number is linked to its source. Where a figure is my own math, like price per flowing barrel, the issue says so.</p>
+
+  <h2>Main sources</h2>
+  <dl class="src">
+    <dt>Well licences</dt><dd>Alberta Energy Regulator, ST1 daily licence lists</dd>
+    <dt>Rig counts</dt><dd>Baker Hughes, with regional detail from RBN Energy</dd>
+    <dt>Prices</dt><dd>DOB Energy selected prices, Reuters market reports</dd>
+    <dt>Deals and companies</dt><dd>Company news releases, The Canadian Press, Reuters</dd>
+  </dl>
+
+  <h2>Fine print</h2>
+  <p>This is a personal project. Nothing here is investment advice, and the opinions are mine, not any employer's or school's.</p>
+</div></main>
+
+<footer><div class="wrap">
+  <p><strong style="color:#fff">The Basin Brief</strong> · by Ben</p>
+</div></footer>
+</body>
+</html>
